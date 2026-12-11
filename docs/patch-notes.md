@@ -78,3 +78,4 @@
 - patch 23 — griffin raccoon — sort spectrum
 - patch 24 — griffin raccoon — sort spectrum
 - patch 25 — griffin raccoon — sort spectrum
+- patch 26 — griffin raccoon — sort spectrum
